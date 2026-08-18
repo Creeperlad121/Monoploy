@@ -1,0 +1,119 @@
+﻿<Project Sdk="Microsoft.NET.Sdk">
+
+  <PropertyGroup>
+    <OutputType>WinExe</OutputType>
+    <TargetFramework>net8.0-windows</TargetFramework>
+    <Nullable>enable</Nullable>
+    <UseWindowsForms>true</UseWindowsForms>
+    <ImplicitUsings>enable</ImplicitUsings>
+  </PropertyGroup>
+
+  <ItemGroup>
+    <Compile Remove="bin\Debug\net8.0-windows\Resources\**" />
+    <EmbeddedResource Remove="bin\Debug\net8.0-windows\Resources\**" />
+    <None Remove="bin\Debug\net8.0-windows\Resources\**" />
+  </ItemGroup>
+
+  <ItemGroup>
+    <Content Include="bin\Resources\Board.jpg" />
+    <Content Include="bin\Resources\ChanceCards\Advance_To_Boardwalk.jpg" />
+    <Content Include="bin\Resources\ChanceCards\Advance_To_Go.jpg" />
+    <Content Include="bin\Resources\ChanceCards\Chance_ATIA.jpg" />
+    <Content Include="bin\Resources\ChanceCards\Chance_ATSCP.jpg" />
+    <Content Include="bin\Resources\ChanceCards\Chance_ATTNR.jpg" />
+    <Content Include="bin\Resources\ChanceCards\Chance_ATTNU.jpg" />
+    <Content Include="bin\Resources\ChanceCards\Chance_BPYD.jpg" />
+    <Content Include="bin\Resources\ChanceCards\Chance_GB3S.jpg" />
+    <Content Include="bin\Resources\ChanceCards\Chance_GOOJF.jpg" />
+    <Content Include="bin\Resources\ChanceCards\Chance_GTJ.jpg" />
+    <Content Include="bin\Resources\ChanceCards\Chance_MGR.jpg" />
+    <Content Include="bin\Resources\ChanceCards\Chance_PPT.jpg" />
+    <Content Include="bin\Resources\ChanceCards\Chance_TAROTR.jpg" />
+    <Content Include="bin\Resources\ChanceCards\Chance_YBALM.jpg" />
+    <Content Include="bin\Resources\ChanceCards\Chance_YHBAECOTB.jpg" />
+    <Content Include="bin\Resources\ComunityChest\CC_Advance_to_Go.jpg" />
+    <Content Include="bin\Resources\ComunityChest\Community_Chest_BEIYF.jpg" />
+    <Content Include="bin\Resources\ComunityChest\Community_Chest_DF.jpg" />
+    <Content Include="bin\Resources\ComunityChest\Community_Chest_FSOS.jpg" />
+    <Content Include="bin\Resources\ComunityChest\Community_Chest_GOO.jpg" />
+    <Content Include="bin\Resources\ComunityChest\Community_Chest_GOOJF.jpg" />
+    <Content Include="bin\Resources\ComunityChest\Community_Chest_GTJ.jpg" />
+    <Content Include="bin\Resources\ComunityChest\Community_Chest_ITR.jpg" />
+    <Content Include="bin\Resources\ComunityChest\Community_Chest_LIM.jpg" />
+    <Content Include="bin\Resources\ComunityChest\Community_Chest_PH.jpg" />
+    <Content Include="bin\Resources\ComunityChest\Community_Chest_PST.jpg" />
+    <Content Include="bin\Resources\ComunityChest\Community_Chest_RFS.jpg" />
+    <Content Include="bin\Resources\ComunityChest\Community_Chest_XFM.jpg" />
+    <Content Include="bin\Resources\ComunityChest\Community_Chest_YAAFSR.jpg" />
+    <Content Include="bin\Resources\ComunityChest\Community_Chest_YHWSPIABC.jpg" />
+    <Content Include="bin\Resources\ComunityChest\Community_Chest_YI.jpg" />
+    <Content Include="bin\Resources\Dice\Dice1.jpg" />
+    <Content Include="bin\Resources\Dice\Dice2.jpg" />
+    <Content Include="bin\Resources\Dice\Dice3.jpg" />
+    <Content Include="bin\Resources\Dice\Dice4.jpg" />
+    <Content Include="bin\Resources\Dice\Dice5.jpg" />
+    <Content Include="bin\Resources\Dice\Dice6.jpg" />
+    <Content Include="bin\Resources\PropertyCards\0,1.png" />
+    <Content Include="bin\Resources\PropertyCards\0,3.png" />
+    <Content Include="bin\Resources\PropertyCards\1,6.png" />
+    <Content Include="bin\Resources\PropertyCards\1,8.png" />
+    <Content Include="bin\Resources\PropertyCards\1,9.png" />
+    <Content Include="bin\Resources\PropertyCards\10,40.jpg" />
+    <Content Include="bin\Resources\PropertyCards\10,40.png" />
+    <Content Include="bin\Resources\PropertyCards\11,40.jpg" />
+    <Content Include="bin\Resources\PropertyCards\11,40.png" />
+    <Content Include="bin\Resources\PropertyCards\2,11.png" />
+    <Content Include="bin\Resources\PropertyCards\2,13.png" />
+    <Content Include="bin\Resources\PropertyCards\2,14.png" />
+    <Content Include="bin\Resources\PropertyCards\2,27.png" />
+    <Content Include="bin\Resources\PropertyCards\3,16.png" />
+    <Content Include="bin\Resources\PropertyCards\3,18.png" />
+    <Content Include="bin\Resources\PropertyCards\3,19.png" />
+    <Content Include="bin\Resources\PropertyCards\4,21.png" />
+    <Content Include="bin\Resources\PropertyCards\4,23.png" />
+    <Content Include="bin\Resources\PropertyCards\4,24.png" />
+    <Content Include="bin\Resources\PropertyCards\5,26.png" />
+    <Content Include="bin\Resources\PropertyCards\5,27.png" />
+    <Content Include="bin\Resources\PropertyCards\5,29.png" />
+    <Content Include="bin\Resources\PropertyCards\6,31.png" />
+    <Content Include="bin\Resources\PropertyCards\6,32.png" />
+    <Content Include="bin\Resources\PropertyCards\6,34.png" />
+    <Content Include="bin\Resources\PropertyCards\7,37.png" />
+    <Content Include="bin\Resources\PropertyCards\7,39.png" />
+    <Content Include="bin\Resources\PropertyCards\8,15.png" />
+    <Content Include="bin\Resources\PropertyCards\8,25.png" />
+    <Content Include="bin\Resources\PropertyCards\8,35.png" />
+    <Content Include="bin\Resources\PropertyCards\8,5.png" />
+    <Content Include="bin\Resources\PropertyCards\9,12.png" />
+    <Content Include="bin\Resources\PropertyCards\9,28.png" />
+    <Content Include="bin\Resources\PropertyCards\Properties 1.png" />
+    <Content Include="bin\Resources\PropertyCards\Properties 2.png" />
+    <Content Include="bin\Resources\Tokens\Boot.png" />
+    <Content Include="bin\Resources\Tokens\Car.png" />
+    <Content Include="bin\Resources\Tokens\Guitar.png" />
+    <Content Include="bin\Resources\Tokens\Hat.png" />
+    <Content Include="bin\Resources\Tokens\Man.png" />
+    <Content Include="bin\Resources\Tokens\Ship.png" />
+    <Content Include="bin\Resources\Tokens\WheelBurrow.png" />
+  </ItemGroup>
+
+  <ItemGroup>
+    <Compile Update="Properties\Resources.Designer.cs">
+      <DesignTime>True</DesignTime>
+      <AutoGen>True</AutoGen>
+      <DependentUpon>Resources.resx</DependentUpon>
+    </Compile>
+  </ItemGroup>
+
+  <ItemGroup>
+    <EmbeddedResource Update="Properties\Resources.resx">
+      <Generator>ResXFileCodeGenerator</Generator>
+      <LastGenOutput>Resources.Designer.cs</LastGenOutput>
+    </EmbeddedResource>
+  </ItemGroup>
+
+  <ItemGroup>
+    <Folder Include="bin\Debug\net8.0-windows\" />
+  </ItemGroup>
+
+</Project>

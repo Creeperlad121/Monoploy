@@ -1,0 +1,352 @@
+﻿<?xml version="1.0" encoding="utf-8"?>
+<root>
+  <!-- 
+    Microsoft ResX Schema 
+    
+    Version 2.0
+    
+    The primary goals of this format is to allow a simple XML format 
+    that is mostly human readable. The generation and parsing of the 
+    various data types are done through the TypeConverter classes 
+    associated with the data types.
+    
+    Example:
+    
+    ... ado.net/XML headers & schema ...
+    <resheader name="resmimetype">text/microsoft-resx</resheader>
+    <resheader name="version">2.0</resheader>
+    <resheader name="reader">System.Resources.ResXResourceReader, System.Windows.Forms, ...</resheader>
+    <resheader name="writer">System.Resources.ResXResourceWriter, System.Windows.Forms, ...</resheader>
+    <data name="Name1"><value>this is my long string</value><comment>this is a comment</comment></data>
+    <data name="Color1" type="System.Drawing.Color, System.Drawing">Blue</data>
+    <data name="Bitmap1" mimetype="application/x-microsoft.net.object.binary.base64">
+        <value>[base64 mime encoded serialized .NET Framework object]</value>
+    </data>
+    <data name="Icon1" type="System.Drawing.Icon, System.Drawing" mimetype="application/x-microsoft.net.object.bytearray.base64">
+        <value>[base64 mime encoded string representing a byte array form of the .NET Framework object]</value>
+        <comment>This is a comment</comment>
+    </data>
+                
+    There are any number of "resheader" rows that contain simple 
+    name/value pairs.
+    
+    Each data row contains a name, and value. The row also contains a 
+    type or mimetype. Type corresponds to a .NET class that support 
+    text/value conversion through the TypeConverter architecture. 
+    Classes that don't support this are serialized and stored with the 
+    mimetype set.
+    
+    The mimetype is used for serialized objects, and tells the 
+    ResXResourceReader how to depersist the object. This is currently not 
+    extensible. For a given mimetype the value must be set accordingly:
+    
+    Note - application/x-microsoft.net.object.binary.base64 is the format 
+    that the ResXResourceWriter will generate, however the reader can 
+    read any of the formats listed below.
+    
+    mimetype: application/x-microsoft.net.object.binary.base64
+    value   : The object must be serialized with 
+            : System.Runtime.Serialization.Formatters.Binary.BinaryFormatter
+            : and then encoded with base64 encoding.
+    
+    mimetype: application/x-microsoft.net.object.soap.base64
+    value   : The object must be serialized with 
+            : System.Runtime.Serialization.Formatters.Soap.SoapFormatter
+            : and then encoded with base64 encoding.
+
+    mimetype: application/x-microsoft.net.object.bytearray.base64
+    value   : The object must be serialized into a byte array 
+            : using a System.ComponentModel.TypeConverter
+            : and then encoded with base64 encoding.
+    -->
+  <xsd:schema id="root" xmlns="" xmlns:xsd="http://www.w3.org/2001/XMLSchema" xmlns:msdata="urn:schemas-microsoft-com:xml-msdata">
+    <xsd:import namespace="http://www.w3.org/XML/1998/namespace" />
+    <xsd:element name="root" msdata:IsDataSet="true">
+      <xsd:complexType>
+        <xsd:choice maxOccurs="unbounded">
+          <xsd:element name="metadata">
+            <xsd:complexType>
+              <xsd:sequence>
+                <xsd:element name="value" type="xsd:string" minOccurs="0" />
+              </xsd:sequence>
+              <xsd:attribute name="name" use="required" type="xsd:string" />
+              <xsd:attribute name="type" type="xsd:string" />
+              <xsd:attribute name="mimetype" type="xsd:string" />
+              <xsd:attribute ref="xml:space" />
+            </xsd:complexType>
+          </xsd:element>
+          <xsd:element name="assembly">
+            <xsd:complexType>
+              <xsd:attribute name="alias" type="xsd:string" />
+              <xsd:attribute name="name" type="xsd:string" />
+            </xsd:complexType>
+          </xsd:element>
+          <xsd:element name="data">
+            <xsd:complexType>
+              <xsd:sequence>
+                <xsd:element name="value" type="xsd:string" minOccurs="0" msdata:Ordinal="1" />
+                <xsd:element name="comment" type="xsd:string" minOccurs="0" msdata:Ordinal="2" />
+              </xsd:sequence>
+              <xsd:attribute name="name" type="xsd:string" use="required" msdata:Ordinal="1" />
+              <xsd:attribute name="type" type="xsd:string" msdata:Ordinal="3" />
+              <xsd:attribute name="mimetype" type="xsd:string" msdata:Ordinal="4" />
+              <xsd:attribute ref="xml:space" />
+            </xsd:complexType>
+          </xsd:element>
+          <xsd:element name="resheader">
+            <xsd:complexType>
+              <xsd:sequence>
+                <xsd:element name="value" type="xsd:string" minOccurs="0" msdata:Ordinal="1" />
+              </xsd:sequence>
+              <xsd:attribute name="name" type="xsd:string" use="required" />
+            </xsd:complexType>
+          </xsd:element>
+        </xsd:choice>
+      </xsd:complexType>
+    </xsd:element>
+  </xsd:schema>
+  <resheader name="resmimetype">
+    <value>text/microsoft-resx</value>
+  </resheader>
+  <resheader name="version">
+    <value>2.0</value>
+  </resheader>
+  <resheader name="reader">
+    <value>System.Resources.ResXResourceReader, System.Windows.Forms, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b77a5c561934e089</value>
+  </resheader>
+  <resheader name="writer">
+    <value>System.Resources.ResXResourceWriter, System.Windows.Forms, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b77a5c561934e089</value>
+  </resheader>
+  <assembly alias="System.Windows.Forms" name="System.Windows.Forms, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b77a5c561934e089" />
+  <data name="WheelBurrow" type="System.Resources.ResXFileRef, System.Windows.Forms">
+    <value>..\bin\Resources\Tokens\WheelBurrow.png;System.Drawing.Bitmap, System.Drawing, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b03f5f7f11d50a3a</value>
+  </data>
+  <data name="Chance_GTJ" type="System.Resources.ResXFileRef, System.Windows.Forms">
+    <value>..\bin\Resources\ChanceCards\Chance_GTJ.jpg;System.Drawing.Bitmap, System.Drawing, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b03f5f7f11d50a3a</value>
+  </data>
+  <data name="Chance_PPT" type="System.Resources.ResXFileRef, System.Windows.Forms">
+    <value>..\bin\Resources\ChanceCards\Chance_PPT.jpg;System.Drawing.Bitmap, System.Drawing, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b03f5f7f11d50a3a</value>
+  </data>
+  <data name="Man" type="System.Resources.ResXFileRef, System.Windows.Forms">
+    <value>..\bin\Resources\Tokens\Man.png;System.Drawing.Bitmap, System.Drawing, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b03f5f7f11d50a3a</value>
+  </data>
+  <data name="Car" type="System.Resources.ResXFileRef, System.Windows.Forms">
+    <value>..\bin\Resources\Tokens\Car.png;System.Drawing.Bitmap, System.Drawing, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b03f5f7f11d50a3a</value>
+  </data>
+  <data name="Dice6" type="System.Resources.ResXFileRef, System.Windows.Forms">
+    <value>..\bin\Resources\Dice\Dice6.jpg;System.Drawing.Bitmap, System.Drawing, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b03f5f7f11d50a3a</value>
+  </data>
+  <data name="Dice2" type="System.Resources.ResXFileRef, System.Windows.Forms">
+    <value>..\bin\Resources\Dice\Dice2.jpg;System.Drawing.Bitmap, System.Drawing, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b03f5f7f11d50a3a</value>
+  </data>
+  <data name="0,1" type="System.Resources.ResXFileRef, System.Windows.Forms">
+    <value>..\bin\Resources\PropertyCards\0,1.png;System.Drawing.Bitmap, System.Drawing, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b03f5f7f11d50a3a</value>
+  </data>
+  <data name="Guitar" type="System.Resources.ResXFileRef, System.Windows.Forms">
+    <value>..\bin\Resources\Tokens\Guitar.png;System.Drawing.Bitmap, System.Drawing, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b03f5f7f11d50a3a</value>
+  </data>
+  <data name="Chance_YBALM" type="System.Resources.ResXFileRef, System.Windows.Forms">
+    <value>..\bin\Resources\ChanceCards\Chance_YBALM.jpg;System.Drawing.Bitmap, System.Drawing, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b03f5f7f11d50a3a</value>
+  </data>
+  <data name="Advance_To_Go" type="System.Resources.ResXFileRef, System.Windows.Forms">
+    <value>..\bin\Resources\ChanceCards\Advance_To_Go.jpg;System.Drawing.Bitmap, System.Drawing, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b03f5f7f11d50a3a</value>
+  </data>
+  <data name="Community_Chest_PH" type="System.Resources.ResXFileRef, System.Windows.Forms">
+    <value>..\bin\Resources\ComunityChest\Community_Chest_PH.jpg;System.Drawing.Bitmap, System.Drawing, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b03f5f7f11d50a3a</value>
+  </data>
+  <data name="Chance_TAROTR" type="System.Resources.ResXFileRef, System.Windows.Forms">
+    <value>..\bin\Resources\ChanceCards\Chance_TAROTR.jpg;System.Drawing.Bitmap, System.Drawing, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b03f5f7f11d50a3a</value>
+  </data>
+  <data name="Community_Chest_YI" type="System.Resources.ResXFileRef, System.Windows.Forms">
+    <value>..\bin\Resources\ComunityChest\Community_Chest_YI.jpg;System.Drawing.Bitmap, System.Drawing, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b03f5f7f11d50a3a</value>
+  </data>
+  <data name="Community_Chest_GOOJF" type="System.Resources.ResXFileRef, System.Windows.Forms">
+    <value>..\bin\Resources\ComunityChest\Community_Chest_GOOJF.jpg;System.Drawing.Bitmap, System.Drawing, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b03f5f7f11d50a3a</value>
+  </data>
+  <data name="Advance_To_Boardwalk" type="System.Resources.ResXFileRef, System.Windows.Forms">
+    <value>..\bin\Resources\ChanceCards\Advance_To_Boardwalk.jpg;System.Drawing.Bitmap, System.Drawing, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b03f5f7f11d50a3a</value>
+  </data>
+  <data name="Ship" type="System.Resources.ResXFileRef, System.Windows.Forms">
+    <value>..\bin\Resources\Tokens\Ship.png;System.Drawing.Bitmap, System.Drawing, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b03f5f7f11d50a3a</value>
+  </data>
+  <data name="Community_Chest_XFM" type="System.Resources.ResXFileRef, System.Windows.Forms">
+    <value>..\bin\Resources\ComunityChest\Community_Chest_XFM.jpg;System.Drawing.Bitmap, System.Drawing, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b03f5f7f11d50a3a</value>
+  </data>
+  <data name="Community_Chest_PST" type="System.Resources.ResXFileRef, System.Windows.Forms">
+    <value>..\bin\Resources\ComunityChest\Community_Chest_PST.jpg;System.Drawing.Bitmap, System.Drawing, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b03f5f7f11d50a3a</value>
+  </data>
+  <data name="Chance_ATSCP" type="System.Resources.ResXFileRef, System.Windows.Forms">
+    <value>..\bin\Resources\ChanceCards\Chance_ATSCP.jpg;System.Drawing.Bitmap, System.Drawing, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b03f5f7f11d50a3a</value>
+  </data>
+  <data name="Chance_BPYD" type="System.Resources.ResXFileRef, System.Windows.Forms">
+    <value>..\bin\Resources\ChanceCards\Chance_BPYD.jpg;System.Drawing.Bitmap, System.Drawing, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b03f5f7f11d50a3a</value>
+  </data>
+  <data name="Community_Chest_RFS" type="System.Resources.ResXFileRef, System.Windows.Forms">
+    <value>..\bin\Resources\ComunityChest\Community_Chest_RFS.jpg;System.Drawing.Bitmap, System.Drawing, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b03f5f7f11d50a3a</value>
+  </data>
+  <data name="Chance_ATTNR" type="System.Resources.ResXFileRef, System.Windows.Forms">
+    <value>..\bin\Resources\ChanceCards\Chance_ATTNR.jpg;System.Drawing.Bitmap, System.Drawing, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b03f5f7f11d50a3a</value>
+  </data>
+  <data name="Community_Chest_LIM" type="System.Resources.ResXFileRef, System.Windows.Forms">
+    <value>..\bin\Resources\ComunityChest\Community_Chest_LIM.jpg;System.Drawing.Bitmap, System.Drawing, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b03f5f7f11d50a3a</value>
+  </data>
+  <data name="Community_Chest_FSOS" type="System.Resources.ResXFileRef, System.Windows.Forms">
+    <value>..\bin\Resources\ComunityChest\Community_Chest_FSOS.jpg;System.Drawing.Bitmap, System.Drawing, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b03f5f7f11d50a3a</value>
+  </data>
+  <data name="CC_Advance_to_Go" type="System.Resources.ResXFileRef, System.Windows.Forms">
+    <value>..\bin\Resources\ComunityChest\CC_Advance_to_Go.jpg;System.Drawing.Bitmap, System.Drawing, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b03f5f7f11d50a3a</value>
+  </data>
+  <data name="Boot" type="System.Resources.ResXFileRef, System.Windows.Forms">
+    <value>..\bin\Resources\Tokens\Boot.png;System.Drawing.Bitmap, System.Drawing, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b03f5f7f11d50a3a</value>
+  </data>
+  <data name="Dice1" type="System.Resources.ResXFileRef, System.Windows.Forms">
+    <value>..\bin\Resources\Dice\Dice1.jpg;System.Drawing.Bitmap, System.Drawing, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b03f5f7f11d50a3a</value>
+  </data>
+  <data name="Community_Chest_YHWSPIABC" type="System.Resources.ResXFileRef, System.Windows.Forms">
+    <value>..\bin\Resources\ComunityChest\Community_Chest_YHWSPIABC.jpg;System.Drawing.Bitmap, System.Drawing, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b03f5f7f11d50a3a</value>
+  </data>
+  <data name="Chance_ATTNU" type="System.Resources.ResXFileRef, System.Windows.Forms">
+    <value>..\bin\Resources\ChanceCards\Chance_ATTNU.jpg;System.Drawing.Bitmap, System.Drawing, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b03f5f7f11d50a3a</value>
+  </data>
+  <data name="Community_Chest_GOO" type="System.Resources.ResXFileRef, System.Windows.Forms">
+    <value>..\bin\Resources\ComunityChest\Community_Chest_GOO.jpg;System.Drawing.Bitmap, System.Drawing, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b03f5f7f11d50a3a</value>
+  </data>
+  <data name="Chance_YHBAECOTB" type="System.Resources.ResXFileRef, System.Windows.Forms">
+    <value>..\bin\Resources\ChanceCards\Chance_YHBAECOTB.jpg;System.Drawing.Bitmap, System.Drawing, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b03f5f7f11d50a3a</value>
+  </data>
+  <data name="Community_Chest_DF" type="System.Resources.ResXFileRef, System.Windows.Forms">
+    <value>..\bin\Resources\ComunityChest\Community_Chest_DF.jpg;System.Drawing.Bitmap, System.Drawing, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b03f5f7f11d50a3a</value>
+  </data>
+  <data name="Community_Chest_GTJ" type="System.Resources.ResXFileRef, System.Windows.Forms">
+    <value>..\bin\Resources\ComunityChest\Community_Chest_GTJ.jpg;System.Drawing.Bitmap, System.Drawing, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b03f5f7f11d50a3a</value>
+  </data>
+  <data name="Chance_GOOJF" type="System.Resources.ResXFileRef, System.Windows.Forms">
+    <value>..\bin\Resources\ChanceCards\Chance_GOOJF.jpg;System.Drawing.Bitmap, System.Drawing, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b03f5f7f11d50a3a</value>
+  </data>
+  <data name="Board" type="System.Resources.ResXFileRef, System.Windows.Forms">
+    <value>..\bin\Resources\Board.jpg;System.Drawing.Bitmap, System.Drawing, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b03f5f7f11d50a3a</value>
+  </data>
+  <data name="Dice5" type="System.Resources.ResXFileRef, System.Windows.Forms">
+    <value>..\bin\Resources\Dice\Dice5.jpg;System.Drawing.Bitmap, System.Drawing, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b03f5f7f11d50a3a</value>
+  </data>
+  <data name="Hat" type="System.Resources.ResXFileRef, System.Windows.Forms">
+    <value>..\bin\Resources\Tokens\Hat.png;System.Drawing.Bitmap, System.Drawing, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b03f5f7f11d50a3a</value>
+  </data>
+  <data name="Dice4" type="System.Resources.ResXFileRef, System.Windows.Forms">
+    <value>..\bin\Resources\Dice\Dice4.jpg;System.Drawing.Bitmap, System.Drawing, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b03f5f7f11d50a3a</value>
+  </data>
+  <data name="Community_Chest_ITR" type="System.Resources.ResXFileRef, System.Windows.Forms">
+    <value>..\bin\Resources\ComunityChest\Community_Chest_ITR.jpg;System.Drawing.Bitmap, System.Drawing, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b03f5f7f11d50a3a</value>
+  </data>
+  <data name="Chance_ATIA" type="System.Resources.ResXFileRef, System.Windows.Forms">
+    <value>..\bin\Resources\ChanceCards\Chance_ATIA.jpg;System.Drawing.Bitmap, System.Drawing, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b03f5f7f11d50a3a</value>
+  </data>
+  <data name="Chance_MGR" type="System.Resources.ResXFileRef, System.Windows.Forms">
+    <value>..\bin\Resources\ChanceCards\Chance_MGR.jpg;System.Drawing.Bitmap, System.Drawing, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b03f5f7f11d50a3a</value>
+  </data>
+  <data name="Dice3" type="System.Resources.ResXFileRef, System.Windows.Forms">
+    <value>..\bin\Resources\Dice\Dice3.jpg;System.Drawing.Bitmap, System.Drawing, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b03f5f7f11d50a3a</value>
+  </data>
+  <data name="Community_Chest_YAAFSR" type="System.Resources.ResXFileRef, System.Windows.Forms">
+    <value>..\bin\Resources\ComunityChest\Community_Chest_YAAFSR.jpg;System.Drawing.Bitmap, System.Drawing, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b03f5f7f11d50a3a</value>
+  </data>
+  <data name="Chance_GB3S" type="System.Resources.ResXFileRef, System.Windows.Forms">
+    <value>..\bin\Resources\ChanceCards\Chance_GB3S.jpg;System.Drawing.Bitmap, System.Drawing, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b03f5f7f11d50a3a</value>
+  </data>
+  <data name="Community_Chest_BEIYF" type="System.Resources.ResXFileRef, System.Windows.Forms">
+    <value>..\bin\Resources\ComunityChest\Community_Chest_BEIYF.jpg;System.Drawing.Bitmap, System.Drawing, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b03f5f7f11d50a3a</value>
+  </data>
+  <data name="Tickmark" type="System.Resources.ResXFileRef, System.Windows.Forms">
+    <value>..\bin\Resources\Tickmark.png;System.Drawing.Bitmap, System.Drawing, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b03f5f7f11d50a3a</value>
+  </data>
+  <data name="0,11" type="System.Resources.ResXFileRef, System.Windows.Forms">
+    <value>..\bin\Resources\PropertyCards\0,1.png;System.Drawing.Bitmap, System.Drawing, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b03f5f7f11d50a3a</value>
+  </data>
+  <data name="0,3" type="System.Resources.ResXFileRef, System.Windows.Forms">
+    <value>..\bin\Resources\PropertyCards\0,3.png;System.Drawing.Bitmap, System.Drawing, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b03f5f7f11d50a3a</value>
+  </data>
+  <data name="1,6" type="System.Resources.ResXFileRef, System.Windows.Forms">
+    <value>..\bin\Resources\PropertyCards\1,6.png;System.Drawing.Bitmap, System.Drawing, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b03f5f7f11d50a3a</value>
+  </data>
+  <data name="1,8" type="System.Resources.ResXFileRef, System.Windows.Forms">
+    <value>..\bin\Resources\PropertyCards\1,8.png;System.Drawing.Bitmap, System.Drawing, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b03f5f7f11d50a3a</value>
+  </data>
+  <data name="1,9" type="System.Resources.ResXFileRef, System.Windows.Forms">
+    <value>..\bin\Resources\PropertyCards\1,9.png;System.Drawing.Bitmap, System.Drawing, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b03f5f7f11d50a3a</value>
+  </data>
+  <data name="2,11" type="System.Resources.ResXFileRef, System.Windows.Forms">
+    <value>..\bin\Resources\PropertyCards\2,11.png;System.Drawing.Bitmap, System.Drawing, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b03f5f7f11d50a3a</value>
+  </data>
+  <data name="2,13" type="System.Resources.ResXFileRef, System.Windows.Forms">
+    <value>..\bin\Resources\PropertyCards\2,13.png;System.Drawing.Bitmap, System.Drawing, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b03f5f7f11d50a3a</value>
+  </data>
+  <data name="2,14" type="System.Resources.ResXFileRef, System.Windows.Forms">
+    <value>..\bin\Resources\PropertyCards\2,14.png;System.Drawing.Bitmap, System.Drawing, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b03f5f7f11d50a3a</value>
+  </data>
+  <data name="3,16" type="System.Resources.ResXFileRef, System.Windows.Forms">
+    <value>..\bin\Resources\PropertyCards\3,16.png;System.Drawing.Bitmap, System.Drawing, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b03f5f7f11d50a3a</value>
+  </data>
+  <data name="3,18" type="System.Resources.ResXFileRef, System.Windows.Forms">
+    <value>..\bin\Resources\PropertyCards\3,18.png;System.Drawing.Bitmap, System.Drawing, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b03f5f7f11d50a3a</value>
+  </data>
+  <data name="3,19" type="System.Resources.ResXFileRef, System.Windows.Forms">
+    <value>..\bin\Resources\PropertyCards\3,19.png;System.Drawing.Bitmap, System.Drawing, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b03f5f7f11d50a3a</value>
+  </data>
+  <data name="4,21" type="System.Resources.ResXFileRef, System.Windows.Forms">
+    <value>..\bin\Resources\PropertyCards\4,21.png;System.Drawing.Bitmap, System.Drawing, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b03f5f7f11d50a3a</value>
+  </data>
+  <data name="4,23" type="System.Resources.ResXFileRef, System.Windows.Forms">
+    <value>..\bin\Resources\PropertyCards\4,23.png;System.Drawing.Bitmap, System.Drawing, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b03f5f7f11d50a3a</value>
+  </data>
+  <data name="4,24" type="System.Resources.ResXFileRef, System.Windows.Forms">
+    <value>..\bin\Resources\PropertyCards\4,24.png;System.Drawing.Bitmap, System.Drawing, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b03f5f7f11d50a3a</value>
+  </data>
+  <data name="5,26" type="System.Resources.ResXFileRef, System.Windows.Forms">
+    <value>..\bin\Resources\PropertyCards\5,26.png;System.Drawing.Bitmap, System.Drawing, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b03f5f7f11d50a3a</value>
+  </data>
+  <data name="5,27" type="System.Resources.ResXFileRef, System.Windows.Forms">
+    <value>..\bin\Resources\PropertyCards\5,27.png;System.Drawing.Bitmap, System.Drawing, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b03f5f7f11d50a3a</value>
+  </data>
+  <data name="5,29" type="System.Resources.ResXFileRef, System.Windows.Forms">
+    <value>..\bin\Resources\PropertyCards\5,29.png;System.Drawing.Bitmap, System.Drawing, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b03f5f7f11d50a3a</value>
+  </data>
+  <data name="6,31" type="System.Resources.ResXFileRef, System.Windows.Forms">
+    <value>..\bin\Resources\PropertyCards\6,31.png;System.Drawing.Bitmap, System.Drawing, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b03f5f7f11d50a3a</value>
+  </data>
+  <data name="6,32" type="System.Resources.ResXFileRef, System.Windows.Forms">
+    <value>..\bin\Resources\PropertyCards\6,32.png;System.Drawing.Bitmap, System.Drawing, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b03f5f7f11d50a3a</value>
+  </data>
+  <data name="6,34" type="System.Resources.ResXFileRef, System.Windows.Forms">
+    <value>..\bin\Resources\PropertyCards\6,34.png;System.Drawing.Bitmap, System.Drawing, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b03f5f7f11d50a3a</value>
+  </data>
+  <data name="7,37" type="System.Resources.ResXFileRef, System.Windows.Forms">
+    <value>..\bin\Resources\PropertyCards\7,37.png;System.Drawing.Bitmap, System.Drawing, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b03f5f7f11d50a3a</value>
+  </data>
+  <data name="7,39" type="System.Resources.ResXFileRef, System.Windows.Forms">
+    <value>..\bin\Resources\PropertyCards\7,39.png;System.Drawing.Bitmap, System.Drawing, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b03f5f7f11d50a3a</value>
+  </data>
+  <data name="8,5" type="System.Resources.ResXFileRef, System.Windows.Forms">
+    <value>..\bin\Resources\PropertyCards\8,5.png;System.Drawing.Bitmap, System.Drawing, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b03f5f7f11d50a3a</value>
+  </data>
+  <data name="8,15" type="System.Resources.ResXFileRef, System.Windows.Forms">
+    <value>..\bin\Resources\PropertyCards\8,15.png;System.Drawing.Bitmap, System.Drawing, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b03f5f7f11d50a3a</value>
+  </data>
+  <data name="8,25" type="System.Resources.ResXFileRef, System.Windows.Forms">
+    <value>..\bin\Resources\PropertyCards\8,25.png;System.Drawing.Bitmap, System.Drawing, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b03f5f7f11d50a3a</value>
+  </data>
+  <data name="8,35" type="System.Resources.ResXFileRef, System.Windows.Forms">
+    <value>..\bin\Resources\PropertyCards\8,35.png;System.Drawing.Bitmap, System.Drawing, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b03f5f7f11d50a3a</value>
+  </data>
+  <data name="9,12" type="System.Resources.ResXFileRef, System.Windows.Forms">
+    <value>..\bin\Resources\PropertyCards\9,12.png;System.Drawing.Bitmap, System.Drawing, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b03f5f7f11d50a3a</value>
+  </data>
+  <data name="9,28" type="System.Resources.ResXFileRef, System.Windows.Forms">
+    <value>..\bin\Resources\PropertyCards\9,28.png;System.Drawing.Bitmap, System.Drawing, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b03f5f7f11d50a3a</value>
+  </data>
+  <data name="10,40-1" type="System.Resources.ResXFileRef, System.Windows.Forms">
+    <value>..\bin\Resources\PropertyCards\10,40.png;System.Drawing.Bitmap, System.Drawing, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b03f5f7f11d50a3a</value>
+  </data>
+  <data name="10,40-2" type="System.Resources.ResXFileRef, System.Windows.Forms">
+    <value>..\bin\Resources\PropertyCards\11,40.png;System.Drawing.Bitmap, System.Drawing, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b03f5f7f11d50a3a</value>
+  </data>
+</root>
